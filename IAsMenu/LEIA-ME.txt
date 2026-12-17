@@ -1,0 +1,11 @@
+IAs Menu - como compilar
+
+Android Studio: extraia o zip, abra a pasta IAsMenu, espere sincronizar (JDK 17)
+e use Build > Build APK(s). APK em app/build/outputs/apk/debug/.
+
+Só com celular (GitHub): crie um repositório, envie os arquivos EXTRAÍDOS mantendo as pastas,
+confira se .github/workflows/apk.yml foi junto (pasta oculta; se não, crie pelo site),
+abra a aba Actions > APK e baixe IAsMenu-apk.
+
+Obs: o "Pro" não tem cobrança; ele é ativado com a sua chave de API,
+que fica salva sem criptografia no aparelho. Não distribua o app com sua chave.
